@@ -5,14 +5,15 @@
 }
 
 :root {
-  --brand: #1a56db;
-  --brand-dark: #1040a8;
-  --brand-light: #e8effd;
-  --sidebar-bg: #0f1629;
+  /* Team 3128 palette: navy=#1b1464, royal=#1b347e, light=#1b3a98, bright=#2a7ae2 */
+  --brand: #2a7ae2;
+  --brand-dark: #1b347e;
+  --brand-light: #e8f1fc;
+  --sidebar-bg: #1b1464;
   --sidebar-text: #c8d3e8;
-  --sidebar-hover: #1a2540;
-  --sidebar-active: #1a56db;
-  --sidebar-active-bg: #1e2d52;
+  --sidebar-hover: #1b347e;
+  --sidebar-active: #2a7ae2;
+  --sidebar-active-bg: #1b3a98;
   --bg: #f4f6fb;
   --surface: #ffffff;
   --text: #1a202c;
@@ -26,8 +27,8 @@
   --warning-border: #f59e0b;
   --warning-text: #92400e;
   --info-bg: #eff6ff;
-  --info-border: #3b82f6;
-  --info-text: #1e40af;
+  --info-border: #2a7ae2;
+  --info-text: #1b347e;
   --radius: 8px;
   --shadow: 0 1px 3px rgba(0,0,0,0.1), 0 1px 2px rgba(0,0,0,0.06);
   --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
@@ -38,7 +39,7 @@ html, body, #root {
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Open Sans', Helvetica, Arial, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
