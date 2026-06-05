@@ -17,11 +17,12 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      js-file: ${{ steps.assets.outputs.js-file }}
     steps:
       - uses: actions/checkout@v4
 
       - name: Setup Pages
-        id: pages
         uses: actions/configure-pages@v4
 
       - uses: actions/setup-node@v4
@@ -31,7 +32,13 @@ jobs:
 
       - run: npm ci
 
-      - run: npm run build -- --base "${{ steps.pages.outputs.base_path }}"
+      - run: npm run build
+
+      - name: Capture JS bundle filename
+        id: assets
+        run: |
+          JS=$(basename "$(ls dist/assets/index-*.js | head -1)")
+          echo "js-file=$JS" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -47,17 +54,21 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
 
-      - name: Wait for CDN propagation
+      - name: Wait for HTML and JS bundle to be live
         run: |
-          URL="${{ steps.deployment.outputs.page_url }}"
-          echo "Polling $URL for up to 3 minutes..."
+          HTML_URL="${{ steps.deployment.outputs.page_url }}"
+          JS_URL="${HTML_URL}assets/${{ needs.build.outputs.js-file }}"
+          echo "Checking:"
+          echo "  $HTML_URL"
+          echo "  $JS_URL"
           for i in $(seq 1 36); do
-            CODE=$(curl -s -o /dev/null -w "%{http_code}" --max-time 10 "$URL" 2>/dev/null || echo "000")
-            if [ "$CODE" = "200" ]; then
-              echo "✓ Site is live (confirmed after ~$((i * 5))s)"
+            HTML=$(curl -s -o /dev/null -w "%{http_code}" --max-time 10 "$HTML_URL" 2>/dev/null || echo 000)
+            JS=$(curl -s -o /dev/null -w "%{http_code}" --max-time 10 "$JS_URL" 2>/dev/null || echo 000)
+            if [ "$HTML" = "200" ] && [ "$JS" = "200" ]; then
+              echo "✓ Site fully live after ~$((i * 5))s"
               exit 0
             fi
-            echo "  Attempt $i/36: HTTP $CODE — waiting 5s..."
+            echo "  [$i/36] HTML=$HTML JS=$JS — retrying in 5s..."
             sleep 5
           done
-          echo "Warning: could not confirm site is live after 3 minutes — CDN may still be propagating"
+          echo "Warning: could not confirm all assets are live after 3 minutes"
