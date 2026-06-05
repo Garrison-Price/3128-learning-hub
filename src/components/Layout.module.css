@@ -1,0 +1,26 @@
+.root {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 2.5rem 3rem;
+  max-width: 860px;
+}
+
+@media (max-width: 768px) {
+  .root {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  .main {
+    padding: 1.5rem 1.25rem;
+    overflow-y: visible;
+  }
+}
