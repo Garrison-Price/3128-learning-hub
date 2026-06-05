@@ -15,6 +15,13 @@ const canBus = {
       `,
     },
     {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/daisychain.png',
+      alt: 'CAN bus daisy-chain topology diagram',
+      caption: 'CAN bus daisy-chain topology. All devices share the same two wires; the last device in the chain must have a 120 Ω termination resistor.',
+      size: 'full',
+    },
+    {
       type: 'callout',
       variant: 'info',
       html: '<strong>Correct topology:</strong> roboRIO → Device A → Device B → Device C → [120 Ω terminator]<br /><strong>Incorrect topology:</strong> roboRIO → Device A; roboRIO → Device B; roboRIO → Device C (star topology — do not do this)',
@@ -44,6 +51,13 @@ const canBus = {
         <p>These wires should ideally be twisted together to cancel out electromagnetic interference (twisted pair). Many pre-made CAN cables are already twisted. When making your own, twist the yellow and green wires at approximately one twist per inch.</p>
         <p>On the PDP and PDH, CANH and CANL are labeled and broken out to dedicated terminals. On motor controllers (Talon FX, Spark MAX), CAN connections are made via the same terminals on each device as part of the daisy-chain.</p>
       `,
+    },
+    {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/can-bus-sparks.jpg',
+      alt: 'CAN bus wiring through two SPARK MAX motor controllers',
+      caption: 'CAN bus daisy-chained through SPARK MAX controllers. Yellow (CANH) and green (CANL) wires enter one side and exit the other.',
+      size: 'medium',
     },
     {
       type: 'quiz',

@@ -32,6 +32,13 @@ const structure = {
       ],
     },
     {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/frc-control-system-layout-rev.svg',
+      alt: 'FRC robot control system layout showing aluminum frame and component placement',
+      caption: 'Full FRC control system layout. The aluminum tube frame provides the structural backbone that all electronics and mechanisms mount to.',
+      size: 'full',
+    },
+    {
       type: 'quiz',
       id: 'mech-struct-q1',
       question: 'Why is 6061-T6 aluminum the dominant structural material in FRC rather than steel, which is stronger per unit cross-section?',
@@ -74,6 +81,13 @@ const structure = {
         <p>Used anywhere the joint might need to be disassembled: motor mounts, wheel bearings, mechanism attachments, and anywhere you want to be able to pit-repair quickly. Bolts can also carry tension loads (pulling the joint apart) that rivets cannot.</p>
         <p>Always use a <strong>nyloc nut</strong> (nylon-insert locking nut) or thread-locking compound (Loctite Blue/243) on bolts that experience vibration. Bolts backed out by vibration cause match-ending failures.</p>
       `,
+    },
+    {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/insulate-REV.jpg',
+      alt: 'Robot frame with electronics mounted, showing aluminum tube construction',
+      caption: 'Electronics mounted to an aluminum tube frame. The 2×1" rectangular tube members are connected at corners with gusset plates and rivets.',
+      size: 'medium',
     },
     {
       type: 'quiz',

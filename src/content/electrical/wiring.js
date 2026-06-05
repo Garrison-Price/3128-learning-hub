@@ -68,9 +68,16 @@ const wiring = {
         <p>The standard for all high-current power connections in FRC (battery terminals, PDP ports, motor controller inputs). Powerpoles are genderless — either end can mate with the other — and are crimped onto the wire, not soldered. Proper crimping requires a dedicated ratcheting crimp tool; a poor crimp will cause intermittent connections and voltage drops.</p>
         <h3>Ring Terminals</h3>
         <p>Used on threaded studs: the main breaker, the battery terminals on older robots, and the PDP/PDH studs. Ring terminals are also crimped. Always match terminal size to both the wire gauge and the bolt/stud diameter.</p>
-        <h3>Wago Lever Nuts (on PDH) / Weidmuller Connectors (on PDP)</h3>
+        <h3>Wago / Weidmuller Connectors</h3>
         <p>The Power Distribution Panel (PDP) uses Weidmuller push-in connectors for the numbered breaker ports. The Power Distribution Hub (PDH) uses spring-cage connectors. Both require a flat-head screwdriver to insert the wire. Strip exactly the right amount of insulation — too little and the wire won't seat; too much and bare wire is exposed.</p>
       `,
+    },
+    {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/terminal-lug-REV.jpg',
+      alt: 'Battery cable terminals with ring lugs crimped on',
+      caption: 'Ring terminal lugs crimped onto the main battery cables — these bolt directly to the main breaker studs.',
+      size: 'medium',
     },
     {
       type: 'callout',
@@ -97,6 +104,13 @@ const wiring = {
         <p>Even a perfect crimp can fail if the wire is free to flex at the connector. <strong>Strain relief</strong> means mechanically securing the cable so that pulling or vibration forces are absorbed by the mount, not the connection.</p>
         <p>Use cable ties (zip ties), Velcro straps, or cable clamps to anchor wires to the frame every 6–12 inches. This is not just tidiness — loose wires are the leading cause of robot failures at competition. A wire that vibrates loose in a match is a match you lose.</p>
       `,
+    },
+    {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/zipties-kitbot.jpg',
+      alt: 'Wires secured with zip ties along a robot frame',
+      caption: 'Zip ties bundle and anchor wires to the frame, preventing vibration from fatiguing connections.',
+      size: 'medium',
     },
     {
       type: 'callout',

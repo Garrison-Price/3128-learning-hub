@@ -14,10 +14,36 @@ export default function ContentRenderer({ blocks, onQuizAnswer }) {
             return <TableBlock key={i} block={block} />
           case 'quiz':
             return <QuizBlock key={block.id} block={block} onAnswer={onQuizAnswer} />
+          case 'image':
+            return <ImageBlock key={i} block={block} />
+          case 'gallery':
+            return <Gallery key={i} block={block} />
           default:
             return null
         }
       })}
+    </div>
+  )
+}
+
+function ImageBlock({ block }) {
+  return (
+    <figure className={`${styles.figure} ${styles[block.size || 'medium']}`}>
+      <img src={block.src} alt={block.alt} className={styles.img} loading="lazy" />
+      {block.caption && <figcaption className={styles.caption}>{block.caption}</figcaption>}
+    </figure>
+  )
+}
+
+function Gallery({ block }) {
+  return (
+    <div className={styles.gallery}>
+      {block.images.map((img, i) => (
+        <figure key={i} className={styles.galleryItem}>
+          <img src={img.src} alt={img.alt} className={styles.img} loading="lazy" />
+          {img.caption && <figcaption className={styles.caption}>{img.caption}</figcaption>}
+        </figure>
+      ))}
     </div>
   )
 }

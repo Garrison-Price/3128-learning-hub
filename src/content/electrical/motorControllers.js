@@ -67,6 +67,31 @@ const motorControllers = {
       ],
     },
     {
+      type: 'gallery',
+      images: [
+        {
+          src: 'https://docs.wpilib.org/en/stable/_images/spark-max-motor-controller.png',
+          alt: 'REV SPARK MAX motor controller',
+          caption: 'REV SPARK MAX',
+        },
+        {
+          src: 'https://docs.wpilib.org/en/stable/_images/spark-flex.png',
+          alt: 'REV SPARK Flex motor controller',
+          caption: 'REV SPARK Flex',
+        },
+        {
+          src: 'https://docs.wpilib.org/en/stable/_images/talonfx.png',
+          alt: 'CTRE Talon FX (Falcon 500 / Kraken X60)',
+          caption: 'CTRE Talon FX',
+        },
+        {
+          src: 'https://docs.wpilib.org/en/stable/_images/victor-spx-motor-controller.png',
+          alt: 'CTRE Victor SPX motor controller',
+          caption: 'CTRE Victor SPX',
+        },
+      ],
+    },
+    {
       type: 'quiz',
       id: 'elec-mc-q2',
       question: 'A team purchases a set of NEO motors for their drivetrain. Which motor controller must they use?',

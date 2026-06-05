@@ -45,6 +45,13 @@ const gearing = {
       html: '<strong>Use a design calculator:</strong> JVN\'s Mechanical Design Calculator (also called the "JVN Calc") is the standard FRC tool for choosing gear ratios. It lets you input motor choice, target speed or cycle time, and mechanism details, then calculates optimal ratios and predicts performance.',
     },
     {
+      type: 'image',
+      src: 'https://wcproducts.com/cdn/shop/files/WCPSingleStageGearbox_front_2_1024x1024.png?v=1709245658',
+      alt: 'WCP Single Stage Gearbox',
+      caption: 'WCP Single Stage Gearbox — a common COTS spur gearbox for FRC. Accepts a variety of ratio plates to target different output speeds.',
+      size: 'small',
+    },
+    {
       type: 'quiz',
       id: 'mech-gear-q2',
       question: 'Your arm is barely able to hold position against gravity at the current 15:1 gear ratio. What change would help?',
@@ -82,6 +89,13 @@ const gearing = {
         ['#25 Chain', 'Drivetrain final drive, long runs', 'Forgiving, adjustable, cheap', 'Stretches, needs tensioning, noisy'],
         ['GT2/HTD Belt', 'Flywheels, elevators, light loads', 'Quiet, light, no lubrication', 'Can snap under shock, less adjustable'],
       ],
+    },
+    {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/layout.jpg',
+      alt: 'Differential drive robot showing chain and sprocket power transmission',
+      caption: 'A typical differential drive layout. Chain and sprocket connect the gearbox output shaft to the driven wheels — note how chain allows the two shafts to be separated by several inches.',
+      size: 'full',
     },
     {
       type: 'quiz',

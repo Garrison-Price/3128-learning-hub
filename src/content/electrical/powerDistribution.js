@@ -19,6 +19,13 @@ const powerDistribution = {
       `,
     },
     {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/circuit-breaker.png',
+      alt: '120A FRC main circuit breaker',
+      caption: 'The 120A main breaker — the red button resets it after a trip. It must be externally accessible on the robot.',
+      size: 'small',
+    },
+    {
       type: 'callout',
       variant: 'info',
       html: 'The main breaker must be mounted so a referee can reach and operate it quickly. If it is buried inside the robot or obstructed, you will fail inspection.',
@@ -56,6 +63,21 @@ const powerDistribution = {
       ],
     },
     {
+      type: 'gallery',
+      images: [
+        {
+          src: 'https://docs.wpilib.org/en/stable/_images/power-distribution-panel.png',
+          alt: 'CTRE Power Distribution Panel (PDP)',
+          caption: 'CTRE PDP',
+        },
+        {
+          src: 'https://docs.wpilib.org/en/stable/_images/power-distribution-hub.png',
+          alt: 'REV Power Distribution Hub (PDH)',
+          caption: 'REV PDH',
+        },
+      ],
+    },
+    {
       type: 'text',
       html: `
         <h2>Breaker Sizing</h2>
@@ -73,6 +95,13 @@ const powerDistribution = {
         ['roboRIO / VRM', '20 A', '18 AWG'],
         ['Radio / Ethernet switch', '10 A (on VRM)', '22 AWG'],
       ],
+    },
+    {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/pdh-motor-power.jpg',
+      alt: 'Motor power wires inserted into PDH breaker ports',
+      caption: 'Motor power leads wired into PDH breaker slots. Each port has its own snap-action breaker protecting that circuit.',
+      size: 'medium',
     },
     {
       type: 'quiz',

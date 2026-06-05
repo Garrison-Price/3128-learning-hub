@@ -26,6 +26,13 @@ const drivetrains = {
       `,
     },
     {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/layout-kitbot.jpg',
+      alt: 'KitBot West Coast Drive chassis',
+      caption: 'The FRC KitBot — a classic West Coast Drive configuration. Six wheels, two gearboxes, direct-drive from motors to wheels.',
+      size: 'full',
+    },
+    {
       type: 'quiz',
       id: 'mech-dt-q1',
       question: 'A West Coast Drive robot needs to move to its right without rotating. What must it do?',
@@ -61,6 +68,13 @@ const drivetrains = {
       type: 'callout',
       variant: 'warning',
       html: '<strong>Mecanum wheel chirality:</strong> Mecanum wheels come in left-hand and right-hand variants. The correct pattern (viewed from above) is: front-left and back-right share one chirality; front-right and back-left share the other — forming an X pattern with the roller axes. Getting this wrong produces incorrect motion even with correct code.',
+    },
+    {
+      type: 'image',
+      src: 'https://docs.wpilib.org/en/stable/_images/am-14u4-6in-mecanum-upgrade.png',
+      alt: 'FRC robot with mecanum wheels',
+      caption: 'KitBot chassis with mecanum wheel upgrade. Note the angled rollers on each wheel — their orientation determines the direction of lateral force.',
+      size: 'medium',
     },
     {
       type: 'quiz',
@@ -108,6 +122,13 @@ const drivetrains = {
         ['Software complexity', 'Low', 'Medium', 'High'],
         ['Typical FRC use', 'Beginner to advanced', 'Intermediate', 'Advanced'],
       ],
+    },
+    {
+      type: 'image',
+      src: 'https://www.swervedrivespecialties.com/cdn/shop/products/MK4iPhoto1_grande.jpg?v=1638781263',
+      alt: 'SDS MK4i swerve drive module',
+      caption: 'SDS MK4i swerve module — one of the most popular COTS swerve options. Each module has a drive motor (speed) and a steer motor (direction), both with independent encoders.',
+      size: 'small',
     },
     {
       type: 'quiz',
